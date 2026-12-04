@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Article — Chanos Bandeng Presto Journal</title>
+  <meta name="description" content="In-depth B2B and culinary briefing from Chanos Bandeng Presto, Semarang, Indonesia." />
+  <meta name="theme-color" content="#072a31" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="assets/icons/icon.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Chanos Bandeng Presto" />
+  <meta property="og:image" content="https://chanosbandengpresto.com/assets/img/og-image.webp" />
+
+  <link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body class="has-hero" data-page="journal">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <!-- Reading Progress Bar -->
+  <div class="read-progress" aria-hidden="true">
+    <div id="read-progress-bar" class="read-progress__bar"></div>
+  </div>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <!-- Article Hero -->
+    <section class="page-hero on-dark" aria-labelledby="art-title">
+      <div class="container page-hero__inner" data-reveal>
+        <div class="cluster" style="margin-bottom:var(--sp-4)">
+          <a href="journal.html" class="chip chip--dark" style="text-decoration:none">&larr; <span data-i18n="nav.journal">Journal</span></a>
+          <span id="art-cat" class="chip chip--amber">Nutrition</span>
+          <span id="art-meta" class="text-xs" style="color:var(--c-on-dark-soft)"></span>
+        </div>
+        <h1 id="art-title" style="font-size:clamp(2rem,1.5rem + 2.4vw,3.35rem)">Loading article…</h1>
+        <p id="art-excerpt" class="lead"></p>
+      </div>
+    </section>
+
+    <section class="section grain">
+      <div class="container">
+        <!-- Cover Photograph -->
+        <div id="art-cover-wrap" class="media media--16x9" style="border-radius:var(--r-xl);max-height:500px;margin-bottom:var(--sp-10);box-shadow:var(--sh-md)">
+          <img id="art-cover-img" src="assets/img/raw-fish.webp" alt="" width="1200" height="750" decoding="async" />
+        </div>
+
+        <!-- Sticky TOC + Prose Body -->
+        <div class="article-shell">
+          <aside class="toc-card" aria-labelledby="toc-title">
+            <h2 id="toc-title" class="toc-card__title">On This Page</h2>
+            <ul id="toc-list" class="toc-list"></ul>
+          </aside>
+
+          <article id="article-prose" class="prose"></article>
+        </div>
+
+        <!-- End-of-article B2B CTA -->
+        <div id="art-cta-box" class="mt-12"></div>
+      </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="section section--alt" aria-labelledby="rel-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="rel-title">Related Briefings</h2>
+        </div>
+        <div id="related-grid" class="grid grid--3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script defer src="data/site.js"></script>
+  <script defer src="data/i18n.js"></script>
+  <script defer src="data/certifications.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="data/articles.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/journal.js"></script>
+</body>
+</html>

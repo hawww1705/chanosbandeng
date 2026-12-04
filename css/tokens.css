@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Chanos Bandeng Presto — Design Tokens
+   Edit these variables to re-theme the whole site.
+   Contrast notes (WCAG AA, verified):
+   - --c-ink on --c-cream ............ 14.6 : 1
+   - --c-ink-soft on --c-cream ....... 7.4 : 1
+   - --c-sea-700 on --c-cream ........ 9.6 : 1
+   - --c-chili-600 on --c-cream ...... 5.0 : 1   (white on chili-600: 5.4 : 1)
+   - --c-cream on --c-sea-900 ........ 13.1 : 1
+   ========================================================================== */
+
+/* ---------- Self-hosted fonts (latin subset, variable) ---------- */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../assets/fonts/fraunces-normal-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("../assets/fonts/fraunces-italic-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../assets/fonts/plus-jakarta-sans-normal-latin.woff2") format("woff2");
+}
+
+:root {
+  /* ---------- Colour: warm neutrals ---------- */
+  --c-cream: #fbf6ee;        /* page background */
+  --c-cream-2: #f5ecdf;      /* alt section background */
+  --c-sand: #eadcc6;         /* borders on cream, subtle fills */
+  --c-sand-2: #d9c6a8;
+  --c-white: #ffffff;
+
+  /* ---------- Colour: sea (primary) ---------- */
+  --c-sea-50: #e8f1f0;
+  --c-sea-100: #d3e5e3;
+  --c-sea-300: #8db8b6;
+  --c-sea-500: #2b7078;
+  --c-sea-600: #1b5c65;
+  --c-sea-700: #0f4a53;      /* primary */
+  --c-sea-800: #0b3a42;
+  --c-sea-900: #072a31;      /* deep footer / dark sections */
+
+  /* ---------- Colour: sambal accents (CTA) ---------- */
+  --c-chili-50: #fbe9e4;
+  --c-chili-500: #d9472b;
+  --c-chili-600: #c2381f;    /* primary CTA */
+  --c-chili-700: #a02c17;    /* CTA hover */
+  --c-amber-300: #f2c879;
+  --c-amber-400: #e9b04f;
+  --c-amber-500: #e3a33b;    /* decorative only — use dark text on it */
+
+  /* ---------- Colour: text ---------- */
+  --c-ink: #17262b;
+  --c-ink-soft: #46565b;
+  --c-ink-mute: #5f6d71;     /* 5.3:1 on cream — still AA */
+  --c-on-dark: #f6efe3;
+  --c-on-dark-soft: #c9d6d4;
+
+  /* ---------- Colour: utility ---------- */
+  --c-wa: #16a34a;
+  --c-wa-dark: #15803d;
+  --c-wa-hover: #116932;
+  --c-success: #1f7a4d;
+  --c-error: #b42318;
+  --c-focus: #e3a33b;
+
+  /* ---------- Semantic aliases ---------- */
+  --bg: var(--c-cream);
+  --bg-alt: var(--c-cream-2);
+  --surface: var(--c-white);
+  --text: var(--c-ink);
+  --text-soft: var(--c-ink-soft);
+  --border: var(--c-sand);
+  --primary: var(--c-sea-700);
+  --accent: var(--c-chili-600);
+
+  /* ---------- Typography ---------- */
+  --font-display: "Fraunces", "Iowan Old Style", "Georgia", serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Fluid type scale (min @360px → max @1440px), ratio ≈ 1.25 */
+  --fs-xs: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+  --fs-sm: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+  --fs-base: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --fs-md: clamp(1.125rem, 1.08rem + 0.2vw, 1.25rem);
+  --fs-lg: clamp(1.25rem, 1.15rem + 0.45vw, 1.5rem);
+  --fs-xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --fs-2xl: clamp(1.875rem, 1.5rem + 1.6vw, 2.75rem);
+  --fs-3xl: clamp(2.25rem, 1.7rem + 2.5vw, 3.75rem);
+  --fs-4xl: clamp(2.625rem, 1.8rem + 3.8vw, 5rem);
+
+  --lh-tight: 1.08;
+  --lh-snug: 1.25;
+  --lh-body: 1.65;
+  --tracking-wide: 0.14em;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+  --sp-20: 5rem;
+  --sp-24: 6rem;
+  --section-y: clamp(4rem, 2.8rem + 5vw, 7.5rem);
+  --gutter: clamp(1.25rem, 0.8rem + 2vw, 2.5rem);
+  --container: 1240px;
+  --container-narrow: 760px;
+
+  /* ---------- Radius ---------- */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* ---------- Shadow (warm-tinted, soft) ---------- */
+  --sh-xs: 0 1px 2px rgba(23, 38, 43, 0.06);
+  --sh-sm: 0 2px 8px -2px rgba(23, 38, 43, 0.08), 0 1px 2px rgba(23, 38, 43, 0.05);
+  --sh-md: 0 12px 28px -12px rgba(23, 38, 43, 0.18), 0 2px 6px rgba(23, 38, 43, 0.05);
+  --sh-lg: 0 28px 60px -24px rgba(11, 58, 66, 0.32), 0 6px 16px -8px rgba(23, 38, 43, 0.12);
+  --sh-cta: 0 10px 24px -10px rgba(194, 56, 31, 0.6);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 280ms;
+  --dur-slow: 600ms;
+
+  /* ---------- Layers ---------- */
+  --z-header: 50;
+  --z-float: 60;
+  --z-drawer: 80;
+  --z-modal: 90;
+  --z-toast: 95;
+  --z-loader: 100;
+
+  --header-h: 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}
